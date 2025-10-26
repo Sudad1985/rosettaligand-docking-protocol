@@ -1,6 +1,6 @@
-# RosettaLigand Docking Protocol (Appendix 4)
+# RosettaLigand Docking Protocol
 
-This repository contains **Appendix 4 — Protocol for ligand docking with RosettaLigand**,  
+This repository contains **Protocol for ligand docking with RosettaLigand**,  
 extracted and cleaned from *Sudad A. Dayl’s PhD Thesis (2018, University of Leicester)*.  
 
 The protocol provides a **step-by-step workflow** to:
