@@ -1,4 +1,4 @@
-# Appendix 4 — Protocol for Ligand Docking with RosettaLigand
+# Protocol for Ligand Docking with RosettaLigand
 
 This protocol outlines the ligand docking workflow using **RosettaLigand**.  
 The **hP2X7R selective antagonist AZ10606120** is used as an example ligand.
